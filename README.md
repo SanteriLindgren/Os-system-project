@@ -1,6 +1,6 @@
-# OSTEP Projects
+# OS and systemprogramming projects
 
-C implementations for three projects from the OSTEP course repository: reverse, unix utilities (my-cat, my-grep, my-zip, my-unzip), and the wish shell.
+C implementations for three projects from Operating systems and systemprogramming course repository: reverse, unix utilities (my-cat, my-grep, my-zip, my-unzip), and the wish shell.
 
 ## Files
 - `project1-reverse/reverse.c`
